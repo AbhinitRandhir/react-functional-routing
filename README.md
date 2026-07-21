@@ -19,4 +19,4 @@ This project is a React Functional Components assignment developed using React R
 - JavaScript (ES6)
 - HTML5
 - CSS3
-- Vite
+- Vite.
