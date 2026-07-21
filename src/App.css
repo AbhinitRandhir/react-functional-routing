@@ -1,0 +1,89 @@
+.container {
+  padding: 20px;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #0d6efd;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  color: yellow;
+}
+
+.navbar a.active {
+  color: yellow;
+  border-bottom: 2px solid yellow;
+}
+
+/* Heading */
+
+h1,
+h3,
+p {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Button */
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084298;
+}
+
+/* Table */
+
+.table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 700px;
+}
+
+.table th,
+.table td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.table th {
+  background: #0d6efd;
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .table {
+    width: 95%;
+  }
+}
